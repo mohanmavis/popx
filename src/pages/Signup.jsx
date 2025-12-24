@@ -73,7 +73,7 @@ export const Signup = () => {
             </div>
           </div>
           <div>
-            <Button to="/Profile" className="bg-[#6c25ff] text-white">
+            <Button to="/Profile" className="bg-brand-primary text-white">
               Create Account
             </Button>
           </div>

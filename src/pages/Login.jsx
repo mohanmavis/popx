@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React from "react";
 import { Button } from "../components/Button";
 import { InputField } from "../components/InputField";
 
@@ -33,7 +33,7 @@ export const Login = () => {
             required
           />
 
-          <Button to="/Profile" className="bg-[#6c25ff] text-white">
+          <Button to="/Profile" className="bg-brand-primary text-white">
             Login
           </Button>
         </div>

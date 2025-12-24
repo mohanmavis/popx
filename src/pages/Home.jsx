@@ -15,12 +15,10 @@ export const Home = () => {
         </div>
 
         <div className="flex flex-col gap-4">
-          {/* Primary Button */}
           <Button to="/signup" className="bg-brand-primary text-white">
             Create Account
           </Button>
 
-          {/* Secondary Button */}
           <Button to="/login" className="bg-brand-secondary text-violet-900">
             Already Registered? Login
           </Button>

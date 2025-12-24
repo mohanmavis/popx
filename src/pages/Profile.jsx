@@ -44,9 +44,7 @@ export const Profile = () => {
           Labore Et Dolore Magna Aliquyam Erat, Sed Diam
         </p>
 
-        <div className="flex-1 border-t border-b border-dashed border-neutral-300 my-4 bg-neutral-50/30">
-          {/* This empty space fills the area between the two dotted lines */}
-        </div>
+        <div className="flex-1 border-t border-b border-dashed border-neutral-300 my-4 bg-neutral-50/30"></div>
       </div>
       <div className="h-px bg-netural-200 mx-6 mt-6" />
     </section>
