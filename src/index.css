@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #6c25ff;
+  --color-brand-secondary: #cebafb;
+  --color-background: #f7f8f9;
+}
+@layer base {
+  body {
+    @apply bg-gray-200 flex items-center justify-center min-h-screen m-0 p-0 overflow-hidden;
+  }
+}
+
+#root {
+  width: 375px;
+  height: 812px;
+
+  @apply bg-white shadow-2xl relative overflow-y-auto overflow-x-hidden;
+
+  background-color: var(--color-background);
+  border: 1px solid #d1d5db;
+}
